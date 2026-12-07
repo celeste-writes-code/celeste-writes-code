@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @celeste.writes.code.
+- 👋 Hi, I’m Celeste.
 - 👀 I’m passionate about MUDs. I would not be a software developer if not for them.
 - 🌱 I’m currently learning advanced Python patterns using a MUD based on Evennia.
 - 💼 I am a Pipeline/Unity developer at a startup that specializes in attractions and room-scale installations.
